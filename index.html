@@ -1,0 +1,10 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no"><link rel="icon" href="data:,"><title>001 · 掌中宇宙｜电子鸡腿堡的 HTML 实验室</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#020308;color:#fff;font:14px system-ui;overflow:hidden}canvas{width:100vw;height:100dvh;display:block;touch-action:none}body:not(.active){cursor:none}
+aside{position:fixed;bottom:5%;left:50%;transform:translateX(-50%);opacity:0;pointer-events:none;transition:opacity .35s;display:flex;gap:5px;white-space:nowrap;padding:5px;background:#070b14b0;border:1px solid #ffffff21;border-radius:32px;backdrop-filter:blur(12px)}
+.active aside{opacity:1;pointer-events:auto}button{background:none;border:none;border-radius:30px;color:#eee;padding:10px 13px;cursor:pointer}button:hover,button.on{background:#fff2;color:#ffdcad}
+output{position:fixed;top:7%;width:100%;text-align:center;pointer-events:none;text-shadow:0 1px 5px black;transition:opacity .4s}
+@media(max-width:550px){button{font-size:12px;padding:10px 7px}}
+</style>
+<canvas></canvas><aside><button data-k="c">手势 C</button><button data-k="r">重播 R</button><button data-k=" ">暂停</button><button data-k="f">全屏 F</button><button data-k="h">帮助</button></aside><output></output>
+<script src="galaxy.js?v=1.2"></script><script src="stage.js?v=1.2"></script></html>
